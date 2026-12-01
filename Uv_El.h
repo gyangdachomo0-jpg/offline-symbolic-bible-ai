@@ -438,6 +438,7 @@ struct DotNetwork{
    Clear_ColourCache();
   }
   
+/*
   float Correlations[335544320]; 
   //I am stuck!
   void Strengthen(double value, int count){
@@ -464,6 +465,7 @@ struct DotNetwork{
   //Raw paint 2gb. 
   
   //correlations is perfectly stored in a memory.
+*/
 
 };
 
