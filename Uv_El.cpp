@@ -76,8 +76,6 @@ float Old = 0;
 float N = 0;
 float O = 0;
 float r_bias = 0;
-//0.995 for 254 to jump to 255 when fading with 0.995 and 0.005;
-//3000000 * 4 channels * 3(rgb); //Structure 
 
 void CartridgePaper_Weights(float writing_weight,float denoising_weight,float rounding_bias){//Maybe 0.99
  O = (writing_weight > 1)?1:writing_weight;
