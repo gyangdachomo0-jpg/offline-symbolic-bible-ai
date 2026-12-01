@@ -28,8 +28,8 @@ double inv_tan(double y, double x){
 
 
 //raw Data files.
-int MultiModal_Channel[4000000];//6000000 spaces * 4 channels
-uint32_t Object_File[4000000];//6000000 - it is dense and mostly empty but for the benefits of correlations
+int MultiModal_Channel[4000000];//2000000 spaces * 2 channels
+uint32_t Object_File[4000000];//4000000 - it is dense and mostly empty but for the benefits of correlations
 int QM_CH[4000000];//Quantified MultiModal_Channel. 
 int full_stop = 0;//Where the data stops in the MultiModalChannel buffer. since they are all correlated data they share one stop
 
