@@ -2,13 +2,11 @@
 #include <iostream>
 #include <cmath>
 #include <cstdint>
-
-
-
+//Uvda d' Elaha (Uv_El) The CraftsManShip of God(3)
 
 
 // Load: folder, prefix, number, digits -> builds name inside
-
+//256 levels Testing levels + lines up with keypad.
 
 //Colours look natural and messy for adaptation.
 double rad = M_PI/180;
@@ -317,6 +315,7 @@ struct DotNetwork{
       double g_an = g_n/sum - sg;
       double b_an = b_n/sum - sb;
       dist = r_an*r_an + g_an*g_an + b_an*b_an;
+      
       disp = (dist < disp)?dist:disp;
 
       if(disp == dist)buff = ct;
@@ -520,7 +519,7 @@ struct DotNetwork{
   int struct_count = 0;
   
   void Clear_Correlations(){
-    for(int cx = 0; cx < 42000000; c++)Correlation_Chart[cx] = 0;
+    for(int cx = 0; cx < 84000000; c++)Correlation_Chart[cx] = 0;
   }
   void Clear_Deviations(){
    for(int mark = 0; mark < 700000; mark++){
@@ -541,7 +540,7 @@ struct DotNetwork{
        int ad = 0;
        int kp = 0;
        
-       for(int p_cr = 0; p_cr < 2000000){
+       for(int p_cr = 0; p_cr < 2000000; p_cr++){
         clt  = p_cr * 2;
         clt1 = clt + 1;
         n_cr  = ObjectFile[clt];
@@ -549,7 +548,6 @@ struct DotNetwork{
  
         
         if(n_cr > 0 || n_cr1 > 0){
-         
          if(struc_count == 0){
           static_paint = n_cr;//to mark wire with colour
           Deviations[n_cr] += 1;
@@ -563,22 +561,21 @@ struct DotNetwork{
          Get_WireColour(static_paint,static_paint1,Correlation_Chart[kp],Correlation_Chart[kp + 1],Correlation_Chart[kp + 2]);
          struc_count = (struc_count + 1)%20;
         }
-        
        }
   }
   
-  void Score(){
+  
+  void Score(){//Heavy for GPU not CPU. but test will be on CPU 
    
-   for(int happen = 0; happen < ; happen++){
-   Get_WireColour2();
-   Get_WireColour2();
+   for(){
+    A step forward for every Deviation of the searched anchor.
+    //Deviations for each 700,000 anchor value.
+    //
+    //
    }
   }
   
-  void Respond(){
-   
-   
-  }
+  
   
   //Then in structure you have object - variable - object.
   //Raw paint 2gb.
@@ -587,6 +584,22 @@ struct DotNetwork{
 
 
 };
+
+struct DotProcessing{
+  
+  void Tokenizer(){
+    
+  }
+  
+  void Response_Lim(){
+   
+  }
+  
+  void Return_Response(){
+   
+  }
+  
+  };
 
 int main() {
   std::cout << "Hello, World!" << std::endl;
